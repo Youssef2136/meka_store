@@ -1,0 +1,166 @@
+{
+    "nav": {
+        "home": "الرئيسية",
+        "shop": "المتجر",
+        "categories": "الأقسام",
+        "about": "عن ميكا",
+        "contact": "كلمنا",
+        "wishlist": "المفضلة",
+        "cart": "شنطة الشياكة",
+        "profile": "حسابي",
+        "login": "تسجيل دخول",
+        "signup": "عمل حساب",
+        "dashboard": "لوحة التحكم",
+        "logout": "خروج"
+    },
+    "footer": {
+        "description": "البرهان الحقيقي لأناقة المرأة",
+        "quick_links": "روابط سريعة",
+        "follow_us": "تابعينا على",
+        "rights": "جميع الحقوق محفوظة."
+    },
+    "home": {
+        "hero": {
+            "subtitle_badge": "كولكشن 2026 الجديد",
+            "title": "البرهان الحقيقي لأناقة المرأة",
+            "subtitle": "اكتشفي كولكشن ميكا الجديد.. رقي وفخامة تليق بيكي.",
+            "cta": "تسوقي دلوقتي"
+        },
+        "services": {
+            "shipping": {
+                "title": "توصيل سريع",
+                "desc": "طلبك هيوصلك لحد الباب"
+            },
+            "security": {
+                "title": "دفع آمن",
+                "desc": "أمان تام لكل معاملاتك"
+            },
+            "quality": {
+                "title": "جودة فاخرة",
+                "desc": "خامات مختارة بعناية عشانك"
+            }
+        },
+        "best_sellers": "الأكثر مبيعاً",
+        "featured": "اخترنا ليكي",
+        "categories_title": "أقسام ميكا",
+        "explore_collection": "اكتشفي المجموعة",
+        "new_items": "وصلنا حديثاً"
+    },
+    "products": {
+        "collection_title": "كولكشن ميكا",
+        "collection_subtitle": "رقي وشياكة لكل مناسبة",
+        "items_count": "{{count}} قطعة",
+        "category_label": "القسم:",
+        "all_categories": "كل الأقسام",
+        "no_results": "للاسف مفيش منتجات في القسم ده دلوقتي.",
+        "loading": "جاري تحضير الكولكشن الفاخر...",
+        "filters": "تصفية"
+    },
+    "product_details": {
+        "back_to_home": "رجوع للرئيسية",
+        "not_found": "المنتج ده مش موجود",
+        "loading": "جاري تحميل تفاصيل المنتج...",
+        "reviews": "({{count}} تقييم)",
+        "original_price": "السعر الأصلي:",
+        "size": "المقاس",
+        "color": "اللون",
+        "add_to_cart": "أضف للسلة",
+        "added": "تمت الإضافة",
+        "out_of_stock": "نفدت الكمية",
+        "unavailable": "المنتج لم يعد متوفراً",
+        "share": "مشاركة",
+        "similar_products": "ممكن يعجبك برضه",
+        "link_copied": "تم نسخ الرابط!",
+        "reviews_title": "تقييمات العملاء",
+        "no_reviews": "مفيش تقييمات للمنتج ده لسه. كوني أول واحدة تقيمه!",
+        "write_review": "كتبي تقييمك",
+        "name_label": "اسمك",
+        "name_placeholder": "اكتبي اسمك هنا...",
+        "rating_label": "التقييم",
+        "comment_placeholder": "شاركنا رأيك في المنتج...",
+        "submit_review": "إرسال التقييم",
+        "review_submitted": "تم إرسال تقييمك بنجاح! هينزل بعد مراجعة الإدارة.",
+        "must_login_review": "لازم تسجلي دخول عشان تقدري تقيمي المنتج.",
+        "pending_approval": "في انتظار المراجعة"
+    },
+    "cart": {
+        "title": "شنطة الشياكة",
+        "empty_msg": "الشنطة لسه فاضية!",
+        "start_shopping": "ابدئي التسوق",
+        "order_summary": "ملخص الطلب",
+        "subtotal": "المجموع",
+        "shipping": "الشحن",
+        "shipping_calc": "بيتحسب عند الدفع",
+        "total": "الإجمالي",
+        "checkout_btn": "إتمام الطلب دلوقتي",
+        "cod_msg": "متاح الدفع عند الاستلام لجميع الطلبات.",
+        "remove": "حذف",
+        "size_color": "المقاس: {{size}} | اللون: {{color}}"
+    },
+    "checkout": {
+        "title": "إتمام الطلب بأمان",
+        "shipping_info": "بيانات التوصيل",
+        "full_name": "الاسم بالكامل",
+        "email": "البريد الإلكتروني",
+        "phone": "رقم الموبايل",
+        "address": "العنوان بالتفصيل",
+        "city": "المحافظة",
+        "postal_code": "الرمز البريدي",
+        "cart_summary": "محتويات الشنطة",
+        "coupon_placeholder": "كود الخصم",
+        "apply_coupon": "تفعيل",
+        "coupon_applied": "تم تفعيل الكود! خصم {{percent}}%",
+        "order_total": "إجمالي الطلب",
+        "place_order": "تأكيد وطلب المنتج",
+        "success": "تم تسجيل طلبك بنجاح!",
+        "failed": "فشل في تسجيل الطلب"
+    },
+    "wishlist": {
+        "title": "قائمة أمنياتي",
+        "empty_msg": "قائمة الأمنيات فاضية.",
+        "empty_desc": "اكتشفي الرقي واحفظي المفضلات هنا.",
+        "explore": "اكتشفي الكولكشن"
+    },
+    "profile": {
+        "admin_badge": "أدمن",
+        "joined": "انضميتي إلينا في {{date}}",
+        "my_wishlist": "مفضلاتي",
+        "wishlist_desc": "المنتجات اللي حبيتيها",
+        "my_cart": "شنطتي",
+        "cart_desc": "القطع الموجودة في الشنطة",
+        "sign_out": "تسجيل خروج",
+        "sign_out_desc": "الخروج من حسابك"
+    },
+    "auth": {
+        "welcome": "نورتينا تاني",
+        "signin_subtitle": "سجلي دخول عشان تكملي شياكتك مع ميكا",
+        "email_label": "البريد الإلكتروني",
+        "email_placeholder": "البريد الإلكتروني هنا",
+        "password_label": "كلمة المرور",
+        "password_placeholder": "••••••••",
+        "signin_btn": "تسجيل دخول",
+        "or_divider": "أو",
+        "continue_with_google": "خشي بحساب جوجل",
+        "no_account": "معندكيش حساب؟",
+        "signup_link": "عمل حساب جديد",
+        "forgot_password": "نسيتي كلمة السر؟",
+        "create_account": "عمل حساب جديد",
+        "signup_subtitle": "انضمي لعالم ميكا واستمتعي بتجربة تسوق راقية",
+        "full_name_label": "الاسم بالكامل",
+        "full_name_placeholder": "اسمك هنا",
+        "already_have_account": "عندك حساب فعلاً؟",
+        "sign_in": "سجلي دخول",
+        "failed": "فشل في تسجيل الدخول",
+        "failed_create_account": "مقدرناش نعمل الحساب دلوقتي.",
+        "failed_google_signin": "فشل الدخول بحساب جوجل."
+    },
+    "common": {
+        "loading": "جاري التحميل...",
+        "error": "حدث خطأ ما",
+        "search": "ابحثي عن جمالك...",
+        "add_to_cart": "أضف للشنطة",
+        "buy_now": "اشتري دلوقتي",
+        "new_badge": "جديد",
+        "currency": "ج.م"
+    }
+}
